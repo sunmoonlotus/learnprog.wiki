@@ -1,8 +1,8 @@
 # 简要说明
 github是代码共享平台，作用有自身备份和找回各个版本（你记录在此的每一次的版本），以及与小伙伴们共享协作
 # 安装说明
-** 1. 进入地址 https://help.github.com/articles/set-up-git/**
- **2. 根据具体的操作系统选择分页，按照说明走**
+ **1. 进入地址 https://help.github.com/articles/set-up-git/**     
+ **2. 根据具体的操作系统选择分页，按照说明走**  
 P.S.如图，选择红框内的分页：  
 ![](https://github.com/uniquey/way-to-use-github/blob/master/github/pages.jpg?raw=true)
 
