@@ -9,7 +9,7 @@ P.S.如图，选择红框内的分页：
 ### 下面以Windows为例展开：
  **1. 往下拉，找到setting up git板块，如图下红框所示，能下载windows版本的应用**  
 ![](https://github.com/uniquey/way-to-use-github/blob/master/github/download.jpg?raw=true)
-
+或直接进入此页面下载：https://desktop.github.com/
 **2. 下载并安装，安装成功后桌面出现两个图标**  
 ![左面的icon为git shell，右边是git hub](https://github.com/uniquey/way-to-use-github/blob/master/github/icon.jpg?raw=true)  
 git shell是输入命令式的，像window的cmd一样。git hub是图形模式的，像普通的软件一样。git hub相对好理解，笔者这边先不写了。笔者习惯用git shell，下面的使用说明会以 git shell作为展开
